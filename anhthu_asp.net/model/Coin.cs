@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace anhthu_asp.net.Models
+namespace anhthu_asp.net.Model
 {
     [Table("coins")]
     public class Coin
